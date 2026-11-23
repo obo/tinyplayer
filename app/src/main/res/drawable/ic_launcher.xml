@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TinyPlayer icon: a cute green android head with headphones -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#263238" android:pathData="M22,0 H86 A22,22 0 0 1 108,22 V86 A22,22 0 0 1 86,108 H22 A22,22 0 0 1 0,86 V22 A22,22 0 0 1 22,0 Z"/>
+    <!-- antennae -->
+    <path android:strokeColor="#3DDC84" android:strokeWidth="3" android:strokeLineCap="round" android:pathData="M42,44 L36,33 M66,44 L72,33"/>
+    <!-- head -->
+    <path android:fillColor="#3DDC84" android:pathData="M28,72 A26,26 0 0 1 80,72 Z"/>
+    <!-- eyes and smile -->
+    <path android:fillColor="#FFFFFF" android:pathData="M43,60 m-3,0 a3,3 0 1 0 6,0 a3,3 0 1 0 -6,0 M65,60 m-3,0 a3,3 0 1 0 6,0 a3,3 0 1 0 -6,0"/>
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="1.8" android:strokeLineCap="round" android:pathData="M49,66 Q54,70 59,66"/>
+    <!-- headphones: band and ear cups -->
+    <path android:strokeColor="#FF7043" android:strokeWidth="4.5" android:strokeLineCap="round" android:pathData="M25,66 A29,29 0 0 1 83,66"/>
+    <path android:fillColor="#FF7043" android:pathData="M19,60 H29 A3,3 0 0 1 32,63 V77 A3,3 0 0 1 29,80 H19 A3,3 0 0 1 16,77 V63 A3,3 0 0 1 19,60 Z"/>
+    <path android:fillColor="#FF7043" android:pathData="M79,60 H89 A3,3 0 0 1 92,63 V77 A3,3 0 0 1 89,80 H79 A3,3 0 0 1 76,77 V63 A3,3 0 0 1 79,60 Z"/>
+</vector>

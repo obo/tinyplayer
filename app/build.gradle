@@ -1,0 +1,18 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.tinyplayer'
+    compileSdk 34
+    defaultConfig {
+        applicationId "com.tinyplayer"
+        minSdk 24          // Android 7.0
+        targetSdk 34
+        versionCode 5
+        versionName "1.4"
+    }
+    buildTypes {
+        debug { }          // debug-signed: installs directly
+        release { minifyEnabled true; shrinkResources true; proguardFiles getDefaultProguardFile('proguard-android-optimize.txt') }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+}
+// no dependencies: framework classes only, no INTERNET permission
